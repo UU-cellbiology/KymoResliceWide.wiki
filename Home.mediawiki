@@ -1,0 +1,11 @@
+Welcome to the '''KymoResliceWide''' plugin wiki!
+
+<img src="http://katpyxa.info/software/KymoResliceWide/KymoResliceWide_logo.png" align="right" style="padding:100px"/> This is [http://www.gnu.org/licenses/gpl.html open-source] [http://rsbweb.nih.gov/ij/ ImageJ] plugin for building kymographs using straight line, polyline or freehand selection of variable thickness (and using either average or maximum intensity across the line).
+<br />
+* '''[[How to install plugin]]'''
+* '''[[How to use plugin (Text Tutorial)]]'''
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~<br />
+Developed in [http://cellbiology.science.uu.nl/ Cell Biology group] of Utrecht University.<br />   
+<a href="mailto:katpyxa@gmail.com">E-mail</a> for any questions.
