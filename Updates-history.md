@@ -1,5 +1,5 @@
 ## 0.4
-- now works with HyperStacks and RGB images;
+- now works with HyperStacks (thanks to Laurie Young) and RGB images;
 
 ## 0.3
 - added check on ImageJ version (should be more than 1.44e);
