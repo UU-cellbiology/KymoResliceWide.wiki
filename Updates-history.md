@@ -1,3 +1,8 @@
+## 0.5
+- fixed image calibration issue, thanks to [cleterrier](https://github.com/cleterrier);
+- fixed Hyperstack reslicing, previously it was performed along Z, not T;
+- added option to ignore image calibration in the dialog.
+
 ## 0.4
 - now works with HyperStacks (thanks to Laurie Young) and RGB images;
 
