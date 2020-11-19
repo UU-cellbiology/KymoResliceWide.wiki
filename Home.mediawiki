@@ -6,6 +6,7 @@ It works with stacks, hyperstacks and RGB images.
 <br />
 * '''[[How to install plugin]]'''
 * '''[[How to use plugin (Text Tutorial)]]'''
+* '''[[How to cite plugin?]]'''
 * '''[http://katpyxa.info/feedbacks/?p=26 Why another kymograph plugin?]'''
 
 
