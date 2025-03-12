@@ -8,7 +8,7 @@ To install plugin in FIJI
 
 To install plugin in ImageJ:
 
-* download and copy the [latest version of KymoResliceWide](https://github.com/ekatrukha/KymoResliceWide/blob/master/KymoResliceWide_.jar?raw=true) file into the **plugins** folder of your ImageJ. (for example, in Windows look for C:\Program Files\ImageJ\plugins)
+* download and copy the [latest version of KymoResliceWide](https://github.com/UU-cellbiology/KymoResliceWide/releases) file into the **plugins** folder of your ImageJ. (for example, in Windows look for C:\Program Files\ImageJ\plugins)
 * restart ImageJ
 * plugin will appear in Plugins menu
 
