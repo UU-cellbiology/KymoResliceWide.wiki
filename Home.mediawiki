@@ -8,8 +8,3 @@ It works with stacks, hyperstacks and RGB images.
 * '''[[How to use plugin (Text Tutorial)]]'''
 * '''[[How to cite plugin?]]'''
 * '''[http://katpyxa.info/feedbacks/?p=26 Why another kymograph plugin?]'''
-
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~<br />
-Developed in [http://cellbiology.science.uu.nl/ Cell Biology group] of Utrecht University.<br />   
-<a href="mailto:katpyxa@gmail.com">E-mail</a> for any questions.
