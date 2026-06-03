@@ -1,9 +1,9 @@
-## 0.7
+## 0.7.0
 - added option to subtract "Minimum", "Average," and "Median" per line;
 - refactor functions, more organized code.
 
 
-## 0.6
+## 0.6.0
 - added "Ignore NaN" options;
 - moved everything to maven;
 - minor code refactoring.
