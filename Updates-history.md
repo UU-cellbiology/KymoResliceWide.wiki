@@ -1,3 +1,12 @@
+## 0.7
+- added option to subtract "Minimum", "Average," and "Median" per line.
+
+
+## 0.6
+- added "Ignore NaN" options;
+- moved everything to maven;
+- minor code refactoring.
+
 ## 0.5
 - fixed image calibration issue, thanks to [cleterrier](https://github.com/cleterrier);
 - fixed Hyperstack reslicing, previously it was performed along Z, not T;
