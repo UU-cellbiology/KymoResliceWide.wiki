@@ -1,5 +1,6 @@
 ## 0.7
-- added option to subtract "Minimum", "Average," and "Median" per line.
+- added option to subtract "Minimum", "Average," and "Median" per line;
+- refactor functions, more organized code.
 
 
 ## 0.6
